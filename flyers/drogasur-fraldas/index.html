@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Drogasur Santo Hilário – Ofertas de Fraldas Tradicionais</title>
+<style>
+@font-face { font-family: "Montserrat"; src: url(fonts/montserrat.woff2) format("woff2"); font-weight: 100 900; }
+:root {
+  --royal: #263a91;   /* sampled from the Drogasur logo background */
+  --royal-dark: #1b2b70;
+  --cyan: #0bbcf5;
+  --cyan-soft: #e3f6fe;
+  --ink: #16224f;
+  --page: #edf3fb;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; }
+body { font-family: "Montserrat", sans-serif; background: var(--page); color: var(--ink); overflow: hidden; }
+.flyer { width: 1080px; height: 1920px; display: flex; flex-direction: column; }
+
+/* Header */
+.header { background: var(--royal); padding: 26px 40px 22px; text-align: center; position: relative; }
+.header img { width: 590px; display: block; margin: 0 auto; }
+.headline { margin-top: 14px; line-height: 1.1; }
+.headline .l1 { display: block; color: var(--cyan); font-weight: 800; font-size: 38px; letter-spacing: 6px; }
+.headline .l2 { display: block; color: #fff; font-weight: 900; font-size: 66px; letter-spacing: -1px; margin-top: 0; line-height: 1.16; }
+
+/* Exclusivity band */
+.exclusive { background: var(--cyan); color: var(--royal-dark); display: flex; align-items: center; justify-content: center; gap: 22px; padding: 16px 30px; }
+.exclusive svg { width: 58px; height: 58px; flex: none; }
+.exclusive .t1 { font-weight: 900; font-size: 40px; line-height: 1.12; letter-spacing: -0.5px; }
+.exclusive .t2 { font-weight: 700; font-size: 23px; margin-top: 2px; color: var(--royal-dark); }
+
+/* Grid */
+.grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 16px; padding: 20px 26px; min-height: 0; }
+.card { background: #fff; border-radius: 22px; box-shadow: 0 4px 14px rgba(22,34,79,.10); border-top: 8px solid var(--cyan); display: flex; flex-direction: column; overflow: hidden; min-height: 0; }
+.photo { flex: 1; min-height: 0; padding: 10px 12px 2px; display: flex; align-items: center; justify-content: center; }
+.photo img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; }
+.name { text-align: center; padding: 4px 10px 0; height: 62px; display: flex; flex-direction: column; justify-content: center; }
+.name .brand { font-weight: 900; font-size: 29px; color: var(--royal); line-height: 1.05; }
+.name .line { font-weight: 700; font-size: 20px; color: #0a8fc0; line-height: 1.15; margin-top: 2px; }
+.sizes { padding: 4px 10px 10px; }
+.sizes .lbl { font-size: 13px; font-weight: 800; letter-spacing: 2px; color: #6b7699; text-align: center; margin-bottom: 5px; }
+.chips { display: flex; gap: 5px; justify-content: center; }
+.chip { flex: 0 1 58px; height: 42px; border-radius: 9px; background: var(--royal); color: #fff; font-weight: 900; font-size: 22px; display: flex; align-items: center; justify-content: center; letter-spacing: -0.5px; }
+.chips.few .chip { flex-basis: 68px; }
+.chips:not(.few) .chip { font-size: 20px; letter-spacing: -1px; }
+.nosize { height: 42px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 16px; font-weight: 700; color: var(--royal); background: var(--cyan-soft); border-radius: 9px; padding: 0 8px; line-height: 1.15; }
+.price { background: var(--royal); color: #fff; display: flex; align-items: flex-start; justify-content: center; padding: 8px 0 10px; line-height: 1; }
+.price .cur { font-size: 24px; font-weight: 800; margin-top: 12px; margin-right: 6px; color: var(--cyan); }
+.price .int { font-size: 64px; font-weight: 900; letter-spacing: -2px; }
+.price .cents { font-size: 30px; font-weight: 900; margin-top: 7px; margin-left: 2px; }
+
+/* Footer */
+.footer { background: var(--royal); color: #fff; text-align: center; padding: 18px 30px 22px; }
+.footer .t1 { line-height: 1.15; }
+.footer .t1 { font-size: 34px; font-weight: 900; }
+.footer .t1 span { color: var(--cyan); }
+</style>
+</head>
+<body>
+<div class="flyer">
+  <header class="header">
+    <img src="img/logo.jpg" alt="Drogasur Medicamentos e Perfumaria">
+    <h1 class="headline"><span class="l1">OFERTAS DE</span><span class="l2">FRALDAS TRADICIONAIS</span></h1>
+  </header>
+
+  <div class="exclusive">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1b2b70" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+    <div>
+      <div class="t1">EXCLUSIVO DROGASUR SANTO HILÁRIO</div>
+      <div class="t2">Promoções válidas somente nesta loja</div>
+    </div>
+  </div>
+
+  <main class="grid">
+    <!-- 1 -->
+    <div class="card">
+      <div class="photo"><img src="img/panda.jpg" alt=""></div>
+      <div class="name"><div class="brand">Panda</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips"><span class="chip">P</span><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">39</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 2 -->
+    <div class="card">
+      <div class="photo"><img src="img/babysec-mega.jpg" alt=""></div>
+      <div class="name"><div class="brand">Babysec</div><div class="line">Mega</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips"><span class="chip">P</span><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">38</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 3 -->
+    <div class="card">
+      <div class="photo"><img src="img/babysec-hiper.jpg" alt=""></div>
+      <div class="name"><div class="brand">Babysec</div><div class="line">Hiper</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips few"><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">69</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 4 -->
+    <div class="card">
+      <div class="photo"><img src="img/isababy.jpg" alt=""></div>
+      <div class="name"><div class="brand">IsaBaby</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips few"><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">25</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 5 -->
+    <div class="card">
+      <div class="photo"><img src="img/huggies.jpg" alt=""></div>
+      <div class="name"><div class="brand">Huggies</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips few"><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">36</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 6 -->
+    <div class="card">
+      <div class="photo"><img src="img/mundo-bita.jpg" alt=""></div>
+      <div class="name"><div class="brand">Mundo Bita</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips few"><span class="chip">M</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">29</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 7 -->
+    <div class="card">
+      <div class="photo"><img src="img/pampers-confort.jpg" alt=""></div>
+      <div class="name"><div class="brand">Pampers</div><div class="line">Confort Sec</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips few"><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">74</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 8 -->
+    <div class="card">
+      <div class="photo"><img src="img/pampers-super.jpg" alt=""></div>
+      <div class="name"><div class="brand">Pampers</div><div class="line">Super Seca</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="chips few"><span class="chip">M</span><span class="chip">G</span><span class="chip">XG</span><span class="chip">XXG</span></div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">69</span><span class="cents">,99</span></div>
+    </div>
+    <!-- 9 -->
+    <div class="card">
+      <div class="photo"><img src="img/pampers-super.jpg" alt=""></div>
+      <div class="name"><div class="brand">Pampers</div><div class="line">Super Seca Mega</div></div>
+      <div class="sizes"><div class="lbl">TAMANHOS</div><div class="nosize">Consulte os tamanhos na loja</div></div>
+      <div class="price"><span class="cur">R$</span><span class="int">49</span><span class="cents">,99</span></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="t1">Somente na <span>Drogasur Santo Hilário.</span></div>
+  </footer>
+</div>
+</body>
+</html>
